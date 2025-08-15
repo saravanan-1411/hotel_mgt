@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run hotel_mgmt.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/hotel_mgmt.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
